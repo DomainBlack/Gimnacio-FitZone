@@ -1,6 +1,7 @@
 # FitZona - Formulario de Inscripción
 
 **Estudiante:** Abib Adonias Gil Coplin 
+
 **Matrícula:** 2025-2700
 
 ## Descripción
